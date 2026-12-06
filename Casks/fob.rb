@@ -10,8 +10,8 @@
 # Scripts/release.sh). Homebrew downloads the already notarized + stapled .app, so
 # Gatekeeper and notifications (with the fob icon) work on every user's machine.
 cask "fob" do
-  version "0.17.2"
-  sha256 "7c57305a8b9dea3aa82497d15ecfcf067e8234b75e8a24edc41331898a22889f"
+  version "0.17.3"
+  sha256 "d5d0f176450ef3077b2db1404ec262c901867e8e776d67f1205077d93fe34097"
 
   url "https://github.com/olivierzol/fob/releases/download/v#{version}/fob-#{version}.zip"
   name "fob"
